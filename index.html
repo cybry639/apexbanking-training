@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apexbanking - Security Awareness Training</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* TOP TRAINING BANNER */
+.training-banner{
+    background:#c62828;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-weight:bold;
+}
+
+/* LOGIN BACKGROUND */
+body{
+    background:#f4f6f9;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#1f3a60;
+    color:white;
+    padding:15px 30px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* LOGIN CARD */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:60px;
+}
+
+.login-card{
+    background:white;
+    padding:30px;
+    width:380px;
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.alert{
+    background:#fff3cd;
+    color:#856404;
+    padding:12px;
+    border-radius:6px;
+    margin-bottom:15px;
+    border-left:5px solid #ffc107;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    margin-top:15px;
+    background:#1f3a60;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#16324f;
+}
+
+/* EDUCATION PANEL */
+.education-panel{
+    display:none;
+    margin:50px auto;
+    width:600px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.education-panel h2{
+    margin-bottom:15px;
+}
+
+.tip{
+    background:#e3f2fd;
+    padding:10px;
+    margin-top:10px;
+    border-left:5px solid #2196f3;
+    border-radius:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="training-banner">
+⚠ SECURITY AWARENESS TRAINING – This is a simulated phishing exercise for educational purposes
+</div>
+
+<div class="navbar">Apexbanking Secure Portal</div>
+
+<div class="container" id="loginSection">
+    <div class="login-card">
+        <div class="alert">
+        🔐 Security Verification Required: We detected unusual activity. Please verify your identity.
+        </div>
+
+        <h3>Secure Login</h3>
+        <input type="text" id="username" placeholder="Username or Account Number">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Verify & Sign In</button>
+    </div>
+</div>
+
+<div class="education-panel" id="educationSection">
+    <h2>🎓 Training Result</h2>
+    <p>This was a simulated phishing awareness demo.</p>
+
+    <div class="tip">
+        ✔ Always check the website URL before entering credentials.
+    </div>
+
+    <div class="tip">
+        ✔ Look for HTTPS and correct domain spelling.
+    </div>
+
+    <div class="tip">
+        ✔ Be cautious of urgent messages creating panic.
+    </div>
+
+    <div class="tip">
+        ✔ Banks rarely ask you to verify accounts via random links.
+    </div>
+
+    <button onclick="reset()">Try Simulation Again</button>
+</div>
+
+<script>
+function login(){
+    document.getElementById("loginSection").style.display="none";
+    document.getElementById("educationSection").style.display="block";
+}
+
+function reset(){
+    document.getElementById("educationSection").style.display="none";
+    document.getElementById("loginSection").style.display="flex";
+}
+</script>
+
+</body>
+</html>
